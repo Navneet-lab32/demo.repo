@@ -1,3 +1,3 @@
 # demo.repo
-this is my first git repository
+This is my first git repository
 Author - Navneet Rana
